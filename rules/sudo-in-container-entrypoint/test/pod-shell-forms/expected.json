@@ -1,0 +1,74 @@
+[
+    {
+        "alertMessage": "container: env-assign in pod: shell-forms-demo  have sudo in entrypoint",
+        "fixPaths": [],
+        "reviewPaths": [
+            "spec.containers[0].command[2]"
+        ],
+        "failedPaths": [
+            "spec.containers[0].command[2]"
+        ],
+        "ruleStatus": "",
+        "packagename": "armo_builtins",
+        "alertScore": 7,
+        "alertObject": {
+            "k8sApiObjects": [
+                {
+                    "apiVersion": "v1",
+                    "kind": "Pod",
+                    "metadata": {
+                        "name": "shell-forms-demo"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "alertMessage": "container: param-default in pod: shell-forms-demo  have sudo in entrypoint",
+        "fixPaths": [],
+        "reviewPaths": [
+            "spec.containers[1].command[2]"
+        ],
+        "failedPaths": [
+            "spec.containers[1].command[2]"
+        ],
+        "ruleStatus": "",
+        "packagename": "armo_builtins",
+        "alertScore": 7,
+        "alertObject": {
+            "k8sApiObjects": [
+                {
+                    "apiVersion": "v1",
+                    "kind": "Pod",
+                    "metadata": {
+                        "name": "shell-forms-demo"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "alertMessage": "container: backslash-escape in pod: shell-forms-demo  have sudo in entrypoint",
+        "fixPaths": [],
+        "reviewPaths": [
+            "spec.containers[2].args[1]"
+        ],
+        "failedPaths": [
+            "spec.containers[2].args[1]"
+        ],
+        "ruleStatus": "",
+        "packagename": "armo_builtins",
+        "alertScore": 7,
+        "alertObject": {
+            "k8sApiObjects": [
+                {
+                    "apiVersion": "v1",
+                    "kind": "Pod",
+                    "metadata": {
+                        "name": "shell-forms-demo"
+                    }
+                }
+            ]
+        }
+    }
+]

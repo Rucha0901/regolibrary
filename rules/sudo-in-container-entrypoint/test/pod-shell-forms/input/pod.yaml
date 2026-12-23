@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: shell-forms-demo
+spec:
+  containers:
+  - name: env-assign
+    image: debian
+    command: ["/bin/sh", "-c", "SUDO=sudo; $SUDO id"]
+  - name: param-default
+    image: debian
+    command: ["/bin/sh", "-c", "${SUDO:-sudo} id"]
+  - name: backslash-escape
+    image: debian
+    command: ["/bin/sh"]
+    args: ["-c", "\\sudo id"]
